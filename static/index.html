@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NoteTool - Prise de Notes Vocales</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Header -->
+        <header class="header">
+            <h1>NoteTool</h1>
+            <div class="status-bar">
+                <span id="status-indicator" class="status-indicator ready"></span>
+                <span id="status-text">Prêt</span>
+                <span id="llm-status" class="llm-status" title="LM Studio">LLM: --</span>
+            </div>
+        </header>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Note Editor Panel -->
+            <section class="note-panel">
+                <div class="panel-header">
+                    <h2>Notes</h2>
+                    <div class="note-stats">
+                        <span id="word-count">0 mots</span>
+                    </div>
+                </div>
+                <div class="note-editor-container">
+                    <textarea id="note-editor" placeholder="Vos notes apparaîtront ici..."></textarea>
+                </div>
+            </section>
+
+            <!-- Chat Panel -->
+            <section class="chat-panel">
+                <div class="panel-header">
+                    <h2>Assistant</h2>
+                </div>
+                <div id="chat-messages" class="chat-messages">
+                    <!-- Messages will be inserted here -->
+                </div>
+                <div class="chat-input-container">
+                    <input type="text" id="chat-input" placeholder="Tapez une commande ou un message... (/help pour l'aide)">
+                    <button id="send-btn" title="Envoyer">
+                        <svg viewBox="0 0 24 24" width="20" height="20">
+                            <path fill="currentColor" d="M2.01 21L23 12 2.01 3 2 10l15 2-15 2z"/>
+                        </svg>
+                    </button>
+                </div>
+            </section>
+        </main>
+
+        <!-- Control Bar -->
+        <footer class="control-bar">
+            <div class="controls-left">
+                <button id="record-btn" class="control-btn record-btn" title="Enregistrer (Espace)">
+                    <svg viewBox="0 0 24 24" width="24" height="24">
+                        <circle fill="currentColor" cx="12" cy="12" r="8"/>
+                    </svg>
+                    <span>Enregistrer</span>
+                </button>
+                <button id="stop-btn" class="control-btn stop-btn" disabled title="Arrêter">
+                    <svg viewBox="0 0 24 24" width="24" height="24">
+                        <rect fill="currentColor" x="6" y="6" width="12" height="12"/>
+                    </svg>
+                    <span>Arrêter</span>
+                </button>
+                <button id="review-btn" class="control-btn review-btn" title="Réviser le texte">
+                    <svg viewBox="0 0 24 24" width="24" height="24">
+                        <path fill="currentColor" d="M3 17.25V21h3.75L17.81 9.94l-3.75-3.75L3 17.25zM20.71 7.04c.39-.39.39-1.02 0-1.41l-2.34-2.34c-.39-.39-1.02-.39-1.41 0l-1.83 1.83 3.75 3.75 1.83-1.83z"/>
+                    </svg>
+                    <span>Réviser</span>
+                </button>
+            </div>
+            <div class="controls-right">
+                <div class="audio-level">
+                    <div id="audio-level-bar" class="audio-level-bar"></div>
+                </div>
+                <span id="recording-time">00:00</span>
+            </div>
+        </footer>
+    </div>
+
+    <script src="/static/js/websocket.js"></script>
+    <script src="/static/js/audio.js"></script>
+    <script src="/static/js/ui.js"></script>
+    <script src="/static/js/app.js"></script>
+</body>
+</html>

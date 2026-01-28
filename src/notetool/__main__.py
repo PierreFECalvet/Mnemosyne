@@ -1,4 +1,4 @@
-"""Allow running with: python -m notetool"""
+""" Allow running with: python -m notetool"""
 
 from notetool.main import main
 

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Lanceur simple pour NoteTool."""
+"""Lanceur simple pour NoteTool. """
 
 import sys
 from pathlib import Path

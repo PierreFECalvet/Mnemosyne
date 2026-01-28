@@ -1,4 +1,4 @@
-"""Main application entry point."""
+""" Main application entry point."""
 
 import logging
 from pathlib import Path

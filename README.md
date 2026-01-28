@@ -84,7 +84,7 @@ NoteTool est une application web de prise de notes vocales qui combine la transc
 
 ## Commandes du Chat
 
-| Commande | Description |
+| Commande | Description | 
 |----------|-------------|
 | `/review` | Révise le texte complet (orthographe, grammaire) |
 | `/correct [mot]` | Corrige un mot spécifique dans son contexte |

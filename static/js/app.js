@@ -1,5 +1,5 @@
 /**
- * Main application module
+ * Main application module 
  */
 
 class App {

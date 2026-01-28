@@ -1,4 +1,4 @@
-"""LLM service for text correction and assistance via LM Studio."""
+""" LLM service for text correction and assistance via LM Studio."""
 
 import json
 import logging

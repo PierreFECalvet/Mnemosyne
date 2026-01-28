@@ -1,4 +1,4 @@
-"""Tests for LLMService."""
+"""Tests for LLMService. """
 
 import pytest
 from unittest.mock import AsyncMock, patch, MagicMock

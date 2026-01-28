@@ -1,5 +1,5 @@
 /**
- * UI management module
+ * UI management module 
  */
 
 class UI {

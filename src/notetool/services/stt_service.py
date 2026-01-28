@@ -1,4 +1,4 @@
-"""Speech-to-Text service using Whisper."""
+""" Speech-to-Text service using Whisper."""
 
 import logging
 from pathlib import Path

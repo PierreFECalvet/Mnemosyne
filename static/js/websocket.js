@@ -1,5 +1,5 @@
 /**
- * WebSocket communication module
+ * WebSocket communication module 
  */
 
 class WebSocketClient {

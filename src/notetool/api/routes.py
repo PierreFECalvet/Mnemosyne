@@ -1,4 +1,4 @@
-"""HTTP routes for the API."""
+""" HTTP routes for the API."""
 
 import logging
 from pathlib import Path

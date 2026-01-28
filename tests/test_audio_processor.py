@@ -1,4 +1,4 @@
-"""Tests for AudioProcessor."""
+"""Tests for AudioProcessor. """
 
 import numpy as np
 import pytest

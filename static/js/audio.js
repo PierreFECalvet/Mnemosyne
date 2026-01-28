@@ -1,5 +1,5 @@
 /**
- * Audio capture module using Web Audio API
+ * Audio capture module using Web Audio API 
  */
 
 class AudioCapture {

@@ -1,4 +1,4 @@
-"""WebSocket handlers for real-time communication."""
+""" WebSocket handlers for real-time communication."""
 
 import asyncio
 import base64

@@ -34,3 +34,4 @@ def sample_text():
 def sample_text_with_errors():
     """Sample text with errors for testing correction."""
     return "Bonjur, ceci est un tset de transcription."
+

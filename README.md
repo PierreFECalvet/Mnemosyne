@@ -1,6 +1,6 @@
-# NoteTool - Prise de Notes Vocales avec IA
+# Mnemosyne NoteTool - Prise de Notes Vocales avec IA
 
-NoteTool est une application web de prise de notes vocales qui combine la transcription Speech-to-Text locale (via Whisper) avec l'assistance d'un LLM local (via LM Studio) pour la correction et l'amélioration du texte.
+Mnemosyne NoteTool est une application web de prise de notes vocales qui combine la transcription Speech-to-Text locale (via Whisper) avec l'assistance d'un LLM local (via LM Studio) pour la correction et l'amélioration du texte.
 
 ## Fonctionnalités
 
